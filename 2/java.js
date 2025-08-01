@@ -1,1 +1,0 @@
-let java=document.getElementById("id")
